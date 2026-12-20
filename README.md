@@ -70,70 +70,70 @@ The global mobile personal finance apps market is valued at approximately **$38.
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   MIT-licensed local-first personal finance and zero-based envelope budgeting system with multi-device sync and mobile-responsive PWA support.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted AGPL-3.0 double-entry personal finance manager supporting budgets, categories, recurring transactions, multi-currency accounts, and REST APIs.
 
-- **[Wallos (`ellite/Wallos`)](https://github.com/ellite/Wallos)** [![GitHub stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
+- **[Wallos (`ellite/Wallos`)](https://github.com/ellite/Wallos)** [![GitHub_Stars](https://img.shields.io/github/stars/ellite/Wallos?style=social&color=white)](https://github.com/ellite/Wallos/stargazers)  
   Open-source, self-hostable personal subscription tracker with a mobile-friendly UI, multi-currency conversion, and renewal notifications.
 
-- **[Ghostfolio (`ghostfolio/ghostfolio`)](https://github.com/ghostfolio/ghostfolio)** [![GitHub stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers)  
+- **[Ghostfolio (`ghostfolio/ghostfolio`)](https://github.com/ghostfolio/ghostfolio)** [![GitHub_Stars](https://img.shields.io/github/stars/ghostfolio/ghostfolio?style=social&color=white)](https://github.com/ghostfolio/ghostfolio/stargazers)  
   Open-source wealth and investment portfolio management platform with a mobile-friendly PWA for tracking stocks, ETFs, crypto, and asset allocation.
 
-- **[Cashew (`jameskokoska/Cashew`)](https://github.com/jameskokoska/Cashew)** [![GitHub stars](https://img.shields.io/github/stars/jameskokoska/Cashew?style=social&color=white)](https://github.com/jameskokoska/Cashew/stargazers)  
+- **[Cashew (`jameskokoska/Cashew`)](https://github.com/jameskokoska/Cashew)** [![GitHub_Stars](https://img.shields.io/github/stars/jameskokoska/Cashew?style=social&color=white)](https://github.com/jameskokoska/Cashew/stargazers)  
   Popular open-source Flutter budget and expense tracker featuring Material You design, recurring bills, multi-currency conversion, and Google Drive backups.
 
-- **[Sure (`we-promise/sure`) & Sure-Companion](https://github.com/we-promise/sure)** [![GitHub stars](https://img.shields.io/github/stars/we-promise/sure?style=social&color=white)](https://github.com/we-promise/sure/stargazers)  
+- **[Sure (`we-promise/sure`) & Sure-Companion](https://github.com/we-promise/sure)** [![GitHub_Stars](https://img.shields.io/github/stars/we-promise/sure?style=social&color=white)](https://github.com/we-promise/sure/stargazers)  
   Active community fork of Maybe Finance (`maybe-finance/maybe`) paired with the offline-first Flutter `Sure-Companion` Android app for personal wealth and expense tracking.
 
-- **[Paisa (`ananthakumaran/paisa`)](https://github.com/ananthakumaran/paisa)** [![GitHub stars](https://img.shields.io/github/stars/ananthakumaran/paisa?style=social&color=white)](https://github.com/ananthakumaran/paisa/stargazers)  
+- **[Paisa (`ananthakumaran/paisa`)](https://github.com/ananthakumaran/paisa)** [![GitHub_Stars](https://img.shields.io/github/stars/ananthakumaran/paisa?style=social&color=white)](https://github.com/ananthakumaran/paisa/stargazers)  
   Open-source personal finance manager built on plain-text accounting (Ledger/Beancount) with a responsive web/mobile interface for net-worth and cash-flow analytics.
 
-- **[ezBookkeeping (`mayswind/ezbookkeeping`)](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+- **[ezBookkeeping (`mayswind/ezbookkeeping`)](https://github.com/mayswind/ezbookkeeping)** [![GitHub_Stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
   Lightweight self-hosted Go/Vue personal finance app with a mobile-first UI, multi-currency exchange rates, receipt OCR, and MCP AI tools.
 
-- **[BeeCount (`TNT-Likely/BeeCount`)](https://github.com/TNT-Likely/BeeCount)** [![GitHub stars](https://img.shields.io/github/stars/TNT-Likely/BeeCount?style=social&color=white)](https://github.com/TNT-Likely/BeeCount/stargazers)  
+- **[BeeCount (`TNT-Likely/BeeCount`)](https://github.com/TNT-Likely/BeeCount)** [![GitHub_Stars](https://img.shields.io/github/stars/TNT-Likely/BeeCount?style=social&color=white)](https://github.com/TNT-Likely/BeeCount/stargazers)  
   Local-first Flutter bookkeeping app for iOS and Android supporting iCloud/WebDAV/S3 sync, AI receipt capture, and Model Context Protocol (MCP) integration.
 
-- **[MoneyManagerEx Android (`moneymanagerex/android-money-manager-ex`)](https://github.com/moneymanagerex/android-money-manager-ex)** [![GitHub stars](https://img.shields.io/github/stars/moneymanagerex/android-money-manager-ex?style=social&color=white)](https://github.com/moneymanagerex/android-money-manager-ex/stargazers)  
+- **[MoneyManagerEx Android (`moneymanagerex/android-money-manager-ex`)](https://github.com/moneymanagerex/android-money-manager-ex)** [![GitHub_Stars](https://img.shields.io/github/stars/moneymanagerex/android-money-manager-ex?style=social&color=white)](https://github.com/moneymanagerex/android-money-manager-ex/stargazers)  
   Mature open-source Android personal finance and multi-account bookkeeping app with budgeting, recurring transactions, and cloud sync.
 
-- **[Abacus (`victorbalssa/abacus`)](https://github.com/victorbalssa/abacus)** [![GitHub stars](https://img.shields.io/github/stars/victorbalssa/abacus?style=social&color=white)](https://github.com/victorbalssa/abacus/stargazers)  
+- **[Abacus (`victorbalssa/abacus`)](https://github.com/victorbalssa/abacus)** [![GitHub_Stars](https://img.shields.io/github/stars/victorbalssa/abacus?style=social&color=white)](https://github.com/victorbalssa/abacus/stargazers)  
   GPL-3.0 open-source React Native/Expo mobile client for Firefly III featuring OAuth2 authentication, Keychain/Keystore encryption, budgets, and net-worth charts.
 
-- **[Seven23 (`sebastienbarbier/seven23`)](https://github.com/sebastienbarbier/seven23)** [![GitHub stars](https://img.shields.io/github/stars/sebastienbarbier/seven23?style=social&color=white)](https://github.com/sebastienbarbier/seven23/stargazers)  
+- **[Seven23 (`sebastienbarbier/seven23`)](https://github.com/sebastienbarbier/seven23)** [![GitHub_Stars](https://img.shields.io/github/stars/sebastienbarbier/seven23?style=social&color=white)](https://github.com/sebastienbarbier/seven23/stargazers)  
   End-to-end encrypted, privacy-focused manual budgeting web and mobile app.
 
-- **[Econumo (`econumo/econumo`)](https://github.com/econumo/econumo)** [![GitHub stars](https://img.shields.io/github/stars/econumo/econumo?style=social&color=white)](https://github.com/econumo/econumo/stargazers)  
+- **[Econumo (`econumo/econumo`)](https://github.com/econumo/econumo)** [![GitHub_Stars](https://img.shields.io/github/stars/econumo/econumo?style=social&color=white)](https://github.com/econumo/econumo/stargazers)  
   Self-hosted Go personal and family budgeting application supporting multi-currency wallets, shared household accounts, and flexible budgets.
 
-- **[GnuCash Pocket (`GnuCash-Pocket/gnucash-android`)](https://github.com/GnuCash-Pocket/gnucash-android)** [![GitHub stars](https://img.shields.io/github/stars/GnuCash-Pocket/gnucash-android?style=social&color=white)](https://github.com/GnuCash-Pocket/gnucash-android/stargazers)  
+- **[GnuCash Pocket (`GnuCash-Pocket/gnucash-android`)](https://github.com/GnuCash-Pocket/gnucash-android)** [![GitHub_Stars](https://img.shields.io/github/stars/GnuCash-Pocket/gnucash-android?style=social&color=white)](https://github.com/GnuCash-Pocket/gnucash-android/stargazers)  
   Kotlin mobile companion app for GnuCash enabling on-the-go double-entry transaction recording, budgeting, and financial tracking.
 
-- **[MyFin Budget (`afaneca/myfin-android`)](https://github.com/afaneca/myfin-android)** [![GitHub stars](https://img.shields.io/github/stars/afaneca/myfin-android?style=social&color=white)](https://github.com/afaneca/myfin-android/stargazers)  
+- **[MyFin Budget (`afaneca/myfin-android`)](https://github.com/afaneca/myfin-android)** [![GitHub_Stars](https://img.shields.io/github/stars/afaneca/myfin-android?style=social&color=white)](https://github.com/afaneca/myfin-android/stargazers)  
   Native Kotlin Android mobile client for the self-hosted MyFin personal finance and cash-flow forecasting platform.
 
-- **[Fingrom (`lyskouski/app-finance`)](https://github.com/lyskouski/app-finance)** [![GitHub stars](https://img.shields.io/github/stars/lyskouski/app-finance?style=social&color=white)](https://github.com/lyskouski/app-finance/stargazers)  
+- **[Fingrom (`lyskouski/app-finance`)](https://github.com/lyskouski/app-finance)** [![GitHub_Stars](https://img.shields.io/github/stars/lyskouski/app-finance?style=social&color=white)](https://github.com/lyskouski/app-finance/stargazers)  
   Open-source platform-agnostic Flutter financial accounting and personal budgeting mobile application.
 
-- **[Budgie (`kailiang0120/budgie`)](https://github.com/kailiang0120/budgie)** [![GitHub stars](https://img.shields.io/github/stars/kailiang0120/budgie?style=social&color=white)](https://github.com/kailiang0120/budgie/stargazers)  
+- **[Budgie (`kailiang0120/budgie`)](https://github.com/kailiang0120/budgie)** [![GitHub_Stars](https://img.shields.io/github/stars/kailiang0120/budgie?style=social&color=white)](https://github.com/kailiang0120/budgie/stargazers)  
   Local-first Flutter personal finance app backed by Drift SQLite featuring multi-currency budgeting, savings goals, and notification-based transaction detection.
 
-- **[Outlayr (`tryoutlayr/outlayr`)](https://github.com/tryoutlayr/outlayr)** [![GitHub stars](https://img.shields.io/github/stars/tryoutlayr/outlayr?style=social&color=white)](https://github.com/tryoutlayr/outlayr/stargazers)  
+- **[Outlayr (`tryoutlayr/outlayr`)](https://github.com/tryoutlayr/outlayr)** [![GitHub_Stars](https://img.shields.io/github/stars/tryoutlayr/outlayr?style=social&color=white)](https://github.com/tryoutlayr/outlayr/stargazers)  
   Local-first open-source expense tracker and budget app built with Expo, React Native, and Convex for tracking spending, subscriptions, and debts on iOS and Android.
 
-- **[Aspend (`sthrnilshaaa/Aspend`)](https://github.com/sthrnilshaaa/Aspend)** [![GitHub stars](https://img.shields.io/github/stars/sthrnilshaaa/Aspend?style=social&color=white)](https://github.com/sthrnilshaaa/Aspend/stargazers)  
+- **[Aspend (`sthrnilshaaa/Aspend`)](https://github.com/sthrnilshaaa/Aspend)** [![GitHub_Stars](https://img.shields.io/github/stars/sthrnilshaaa/Aspend?style=social&color=white)](https://github.com/sthrnilshaaa/Aspend/stargazers)  
   Privacy-first, offline-first Android expense and income tracker built with Flutter, Hive local storage, voice input, and SMS transaction parsing.
 
-- **[Flo (`j-ordanos/Flo`)](https://github.com/j-ordanos/Flo)** [![GitHub stars](https://img.shields.io/github/stars/j-ordanos/Flo?style=social&color=white)](https://github.com/j-ordanos/Flo/stargazers)  
+- **[Flo (`j-ordanos/Flo`)](https://github.com/j-ordanos/Flo)** [![GitHub_Stars](https://img.shields.io/github/stars/j-ordanos/Flo?style=social&color=white)](https://github.com/j-ordanos/Flo/stargazers)  
   Local-first Flutter personal finance tracker with optional Supabase cloud sync.
 
-- **[Eyrie (`Syddevv/eyrie`)](https://github.com/Syddevv/eyrie)** [![GitHub stars](https://img.shields.io/github/stars/Syddevv/eyrie?style=social&color=white)](https://github.com/Syddevv/eyrie/stargazers)  
+- **[Eyrie (`Syddevv/eyrie`)](https://github.com/Syddevv/eyrie)** [![GitHub_Stars](https://img.shields.io/github/stars/Syddevv/eyrie?style=social&color=white)](https://github.com/Syddevv/eyrie/stargazers)  
   Offline-first React Native, Expo, SQLite, and Supabase budgeting and savings goal app.
 
-- **[LibreBudgeteer (`mzakharo/librebudgeteer`)](https://github.com/mzakharo/librebudgeteer)** [![GitHub stars](https://img.shields.io/github/stars/mzakharo/librebudgeteer?style=social&color=white)](https://github.com/mzakharo/librebudgeteer/stargazers)  
+- **[LibreBudgeteer (`mzakharo/librebudgeteer`)](https://github.com/mzakharo/librebudgeteer)** [![GitHub_Stars](https://img.shields.io/github/stars/mzakharo/librebudgeteer?style=social&color=white)](https://github.com/mzakharo/librebudgeteer/stargazers)  
   Self-hosted Flutter Mint alternative with automated transaction sync and categorization.
 
 
