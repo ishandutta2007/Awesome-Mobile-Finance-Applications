@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a192f" />
+      <stop offset="50%" stop-color="#112240" />
+      <stop offset="100%" stop-color="#0f3460" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="100%" stop-color="#3a7bd5" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e3a5f" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="200" y1="0" x2="200" y2="300" />
+    <line x1="400" y1="0" x2="400" y2="300" />
+    <line x1="600" y1="0" x2="600" y2="300" />
+    <line x1="800" y1="0" x2="800" y2="300" />
+    <line x1="1000" y1="0" x2="1000" y2="300" />
+  </g>
+
+  <!-- Dynamic Animated Background Elements (kept in background behind text) -->
+  <g opacity="0.28">
+    <!-- Animated Financial Trend Line -->
+    <path d="M 50 250 Q 200 220 350 235 T 650 180 T 950 130 T 1150 75" fill="none" stroke="url(#emeraldGrad)" stroke-width="3" stroke-dasharray="1200" stroke-dashoffset="1200">
+      <animate attributeName="stroke-dashoffset" from="1200" to="0" dur="4s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Floating Mobile Finance Pills -->
+    <rect x="850" y="35" width="140" height="32" rx="16" fill="#1e3a5f" stroke="#00d2ff" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1010" y="75" width="130" height="32" rx="16" fill="#1e3a5f" stroke="#10b981" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,8; 0,0" dur="5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="880" y="215" width="160" height="32" rx="16" fill="#1e3a5f" stroke="#3a7bd5" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="4.5s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Pulsing Nodes -->
+    <circle cx="950" cy="130" r="6" fill="#34d399">
+      <animate attributeName="r" values="4;8;4" dur="2.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="650" cy="180" r="5" fill="#00d2ff">
+      <animate attributeName="r" values="3;7;3" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="3s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always on top, high contrast) -->
+  <g>
+    <!-- Backdrop for guaranteed readability -->
+    <rect x="48" y="65" width="760" height="170" rx="12" fill="#0a192f" opacity="0.78" />
+    <rect x="48" y="65" width="6" height="170" rx="3" fill="url(#emeraldGrad)" />
+
+    <text x="78" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Mobile Finance Applications
+    </text>
+    <text x="78" y="170" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Personal Finance Ecosystems
+    </text>
+    <text x="78" y="205" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#34d399">
+      Budgeting  •  Neobanking  •  Expense Tracking  •  Net Worth  •  Self-Hosted
+    </text>
+  </g>
+</svg>
